@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// 🔌 connect to Arduino
+// connect to Arduino
 const port = new SerialPort({
     path: "/dev/cu.usbserial-10",
     baudRate: 9600
